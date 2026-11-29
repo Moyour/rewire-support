@@ -34,6 +34,6 @@ If this policy changes, we'll update this page and the date above.
 
 ## Contact
 
-Questions? Email **kazeem.salau@yahoo.com**.
+Questions? Email **contact@oremiimedia.com**.
 
 [Back to support](./)

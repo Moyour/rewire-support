@@ -8,7 +8,7 @@ A few words worth repeating, chosen for you every morning.
 
 ## Get help
 
-Email **kazeem.salau@yahoo.com** and we'll reply within a few days.
+Email **contact@oremiimedia.com** and we'll reply within a few days.
 
 ## Common questions
 
